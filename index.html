@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exam Revision Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📘 Smart Exam Revision Tracker</h1>
+    <p>Plan Smarter • Study Faster • Perform Better</p>
+  </header>
+
+  <main>
+    <!-- Input Section -->
+    <section id="input-section">
+      <h2>➕ Add Your Subjects</h2>
+      <input type="text" id="subject" placeholder="Subject Name" />
+      <input type="number" id="days" placeholder="Days Left" />
+      <input type="number" id="difficulty" placeholder="Difficulty (1-5)" />
+      <input type="number" id="weightage" placeholder="Weightage (Out of 100)" />
+      <button onclick="addSubject()">Add Subject</button>
+    </section>
+
+    <!-- Display Section -->
+    <section id="subject-list">
+      <h2>📋 Revision Plan</h2>
+      <table id="subjects-table">
+        <tr>
+          <th>Subject</th>
+          <th>Days Left</th>
+          <th>Difficulty</th>
+          <th>Weightage</th>
+          <th>Suggested Hours</th>
+          <th>Priority</th>
+          <th>Status</th>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Progress Section -->
+    <section id="progress-section">
+      <h2>📈 Progress Tracker</h2>
+      <div id="progress-bar-container">
+        <div id="progress-bar"></div>
+      </div>
+      <p id="progress-text">Progress: 0%</p>
+      <p id="motivation">Keep going! You can do it 💪</p>
+    </section>
+
+    <!-- Leaderboard -->
+    <section id="leaderboard-section">
+      <h2>🏆 Leaderboard & Achievements</h2>
+      <ul id="leaderboard"></ul>
+      <div id="badges"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>✨ Built with ❤️ for Students | DSA Mini Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
